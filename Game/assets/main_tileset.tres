@@ -1,0 +1,63 @@
+[gd_resource type="TileSet" format=3 uid="uid://cou1mbqsxk5pn"]
+
+[ext_resource type="Texture2D" uid="uid://dkbnakeqdof26" path="res://textures/blocks/ff_game_main_soil_with_snow.png" id="1_xea7k"]
+[ext_resource type="Texture2D" uid="uid://f5hga1nb77n" path="res://textures/blocks/ff_main_cloud.png" id="2_826h5"]
+[ext_resource type="Texture2D" uid="uid://bg3j4jibo1ihr" path="res://textures/blocks/ff_stone_with_moss.png" id="3_dyeiw"]
+[ext_resource type="Texture2D" uid="uid://cf7qou3kqodod" path="res://textures/blocks/ff_stone_with_nothing_xd.png" id="4_pq8aw"]
+[ext_resource type="Texture2D" uid="uid://dovj7k4shd3hj" path="res://textures/blocks/ff_game_main_soil.png" id="5_hssjj"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_dqvso"]
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_xea7k"]
+polygon = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pusn8"]
+resource_name = "ff_solid"
+texture = ExtResource("1_xea7k")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_xea7k")
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ofg56"]
+texture = ExtResource("2_826h5")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_826h5"]
+polygon = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rhap6"]
+resource_name = "ff_stone_mossed"
+texture = ExtResource("3_dyeiw")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_826h5")
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7biib"]
+resource_name = "ff_stone"
+texture = ExtResource("4_pq8aw")
+texture_region_size = Vector2i(64, 64)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_dyeiw"]
+polygon = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8be8r"]
+texture = ExtResource("5_hssjj")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_dyeiw")
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[resource]
+tile_size = Vector2i(64, 64)
+occlusion_layer_0/light_mask = 1
+physics_layer_0/collision_layer = 1
+physics_layer_0/physics_material = SubResource("PhysicsMaterial_dqvso")
+physics_layer_1/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_pusn8")
+sources/1 = SubResource("TileSetAtlasSource_ofg56")
+sources/2 = SubResource("TileSetAtlasSource_rhap6")
+sources/3 = SubResource("TileSetAtlasSource_7biib")
+sources/4 = SubResource("TileSetAtlasSource_8be8r")

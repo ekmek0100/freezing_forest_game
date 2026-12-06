@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://dgg82ff447ssg"]
+
+[ext_resource type="Script" uid="uid://dsmnkm5lvxoao" path="res://scripts/ff_main_menu.gd" id="1_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://ncxrkeqxl88" path="res://textures/blocks/ff_main_menu.png" id="2_bqqt6"]
+[ext_resource type="Texture2D" uid="uid://d2kij2kw0xbvw" path="res://textures/ui/icon.png" id="3_bqqt6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tkla5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_o34q6"]
+
+[node name="MainMenu" type="Control" unique_id=1048534548]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ekxnf")
+on_start_clicked_scene_load = "res://scenes/ff_game.tscn"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1060174359]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.5425347
+anchor_top = 0.55864197
+anchor_right = 2.5425348
+anchor_bottom = 1.558642
+offset_left = -294.0
+offset_top = -651.0
+offset_right = 211.70999
+offset_bottom = -151.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bqqt6")
+metadata/_edit_use_anchors_ = true
+
+[node name="start game" type="Button" parent="TextureRect" unique_id=573176765]
+layout_mode = 0
+offset_left = 83.0
+offset_top = 181.0
+offset_right = 353.0
+offset_bottom = 278.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_tkla5")
+action_mode = 0
+button_mask = 7
+metadata/_edit_use_anchors_ = true
+
+[node name="exit" type="Button" parent="TextureRect" unique_id=1973744620]
+layout_mode = 0
+offset_left = 176.0
+offset_top = 506.0
+offset_right = 630.0
+offset_bottom = 594.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_o34q6")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1069928282]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0069444445
+anchor_top = 0.012345679
+anchor_right = 0.2777778
+anchor_bottom = 0.7777778
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="play" type="Button" parent="VBoxContainer" unique_id=1140382601]
+layout_mode = 2
+text = "PLAY"
+
+[node name="exit" type="Button" parent="VBoxContainer" unique_id=545098024]
+layout_mode = 2
+text = "EXIT"
+
+[node name="Label" type="Label" parent="." unique_id=1769950438]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5554445
+anchor_top = 0.9133087
+anchor_right = 0.9930556
+anchor_bottom = 0.9876542
+offset_left = 0.12792969
+offset_top = 0.17596436
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 32
+text = "v0.3-2 Beta 2"
+horizontal_alignment = 2
+vertical_alignment = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1094064263]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0069444445
+anchor_top = 0.79012346
+anchor_right = 0.11838889
+anchor_bottom = 0.9879999
+offset_right = -0.3840027
+offset_bottom = -0.22399902
+texture = ExtResource("3_bqqt6")
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Label2" type="Label" parent="." unique_id=1349020844]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.125
+anchor_top = 0.79012346
+anchor_right = 0.6113889
+anchor_bottom = 0.988
+offset_right = -0.32000732
+offset_bottom = -0.22399902
+theme_override_font_sizes/font_size = 64
+text = "Freezing Forest"
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
